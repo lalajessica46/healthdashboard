@@ -1,0 +1,7 @@
+.env*
+*.db
+*.sqlite*
+*.backup.json
+private/
+node_modules/
+.DS_Store

@@ -35,4 +35,4 @@ The evidence library is a manually curated starter list, not a comprehensive or 
 
 ## Development
 
-`node --check app.js` and `node --check sw.js` validate JavaScript syntax. No production health-data storage or cloud syncing is implemented.
+`node --check app.js` and `node --check sw.js` validate JavaScript syntax. Run `node tests/smoke.cjs` to test screen rendering, demo generation, persistence, checklist, form generation, backup validation and math using a mocked DOM. This does not replace real browser testing. No production health-data storage or cloud syncing is implemented.
