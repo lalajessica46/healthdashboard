@@ -12,7 +12,8 @@ Open http://localhost:8000 (or serve the directory using any static web server).
 
 ## Features
 
-- Daily rituals and check-in, seven-day activity and sleep charts, care reminders
+- Information-first health overview, optional wellness entry, seven-day activity and sleep charts, care reminders
+- Cycle & acne: event-only tracking, separate natural-cycle and standard pill-pack anchors, exploratory recurrence window based on at least two completed intervals; no ovulation prediction or probability
 - Manual lab log, lab-supplied units/ranges/flags; no automated diagnosis
 - Skin diary and AM/PM product inventory
 - Fitness, sleep and recovery, meals and supplement inventory
@@ -35,4 +36,4 @@ The evidence library is a manually curated starter list, not a comprehensive or 
 
 ## Development
 
-`node --check app.js` and `node --check sw.js` validate JavaScript syntax. Run `node tests/smoke.cjs` to test screen rendering, demo generation, persistence, checklist, form generation, backup validation and math using a mocked DOM. This does not replace real browser testing. No production health-data storage or cloud syncing is implemented.
+`node --check app.js` and `node --check sw.js` validate JavaScript syntax. Run `node tests/smoke.cjs` to test screen rendering, demo generation, persistence, checklist, form generation, backup validation and math using a mocked DOM. This does not replace real browser testing. Run `node tests/cycle.cjs` for recurrence-estimator edge cases. No production health-data storage or cloud syncing is implemented.
